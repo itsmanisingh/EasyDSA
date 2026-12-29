@@ -1,0 +1,20 @@
+1. Largest element
+2. Second largest
+3. Smallest element
+4. Reverse array
+5. Remove duplicates
+6. Find duplicate
+7. Missing number
+8. Frequency of elements
+9. Move zeros to end
+10. Common elements
+11. Reverse string
+12. Palindrome string
+13. Count vowels
+14. Character frequency
+15. First non-repeating character
+16. Remove duplicate characters
+17. Anagram
+18. Longest word
+19. Prime number
+20. Fibonacci
